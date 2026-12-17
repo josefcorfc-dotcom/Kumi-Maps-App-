@@ -254,6 +254,9 @@ const PlacesSearch = ({
             <div className="text-[10px] text-slate-500 dark:text-slate-400">
               IMEI: <span className="text-emerald-600 dark:text-emerald-400 font-bold">866276073146473</span>
             </div>
+            <div className="text-[10px] text-slate-500 dark:text-slate-400">
+              Wi-Fi MAC: <span className="text-cyan-600 dark:text-cyan-400 font-bold">08:aa:55:ee:c6:13</span>
+            </div>
             <div className="text-[9px] text-indigo-500 dark:text-indigo-400 tracking-tighter">
               ∞ - n = NeuroBIN (H=0.9998, ε=0.994)
             </div>

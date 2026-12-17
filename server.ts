@@ -18,7 +18,8 @@ async function startServer() {
     res.json({ 
       apiKey: process.env.GOOGLE_MAPS_API_KEY || null,
       clientId: process.env.KUMI_CLIENT_ID || null,
-      imei: process.env.DEVICE_IMEI || null
+      imei: process.env.DEVICE_IMEI || null,
+      wifiMac: process.env.WIFI_MAC || null
     });
   });
 
